@@ -1,0 +1,274 @@
+/* ── Cardápio Literário 2.0 – custom overrides ── */
+
+body {
+    background-color: #fdf6f8;
+    color: #554448;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #efc0cc !important;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    clip-path: inset(0px -6px -6px -6px);
+}
+
+.navbar-brand,
+.nav-link {
+    color: #554448 !important;
+    font-weight: 600;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+    color: #f5dfe6 !important;
+}
+
+.navbar .navbar-nav {
+    font-size: 1.0rem;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+/* Header */
+.site-header {
+    background-color: #efc0cc;
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+.site-header h1 {
+    color: #554448;
+    font-size: 2rem;
+    margin-bottom: 5px;
+    font-weight: bolder;
+}
+
+.site-header p {
+    color: #81626a;
+    font-weight: 600;
+}
+
+/* Cards */
+.book-card {
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+    padding: 20px;
+    height: 100%;
+}
+
+.book-card img {
+    width: 130px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto;
+}
+
+.book-card h5 {
+    color: #81626a;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+.book-card p {
+    color: #c195a0;
+    font-size: 0.85rem;
+}
+
+.badge-genre {
+    background-color: #efc0cc;
+    color: #81626a;
+    font-size: 0.75rem;
+    padding: 3px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-top: 20px;
+}
+
+/* Sidebar cards */
+.sidebar-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.sidebar-card img {
+    width: 80%;
+    display: block;
+    margin: 16px auto 0;
+}
+
+.sidebar-card-signup img {
+    width: 55%;
+}
+
+.sidebar-card .card-body h5 {
+    color: #81626a;
+    font-size: 1rem;
+}
+
+.sidebar-card .form-label {
+    font-size: 0.8rem;
+}
+
+.sidebar-card .form-control::placeholder {
+    color: #c195a0;
+}
+
+.sidebar-card .card-body p {
+    color: #c195a0;
+    font-size: 0.85rem;
+}
+
+/* Buttons */
+.button-pink {
+    background-color: #efc0cc;
+    color: #81626a;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.button-pink:hover {
+    background-color: #f5dfe6;
+    color: #81626a;
+}
+
+/* Pricing table */
+.pricing-section {
+    background-color: #fdf6f8;
+    padding: 40px 0;
+}
+
+.pricing-section .container {
+    max-width: 800px;
+}
+
+.pricing-section h2 {
+    color: #81626a;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.pricing-section .table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table thead {
+    background-color: #fdf6f8;
+    color: #c195a0 !important;
+}
+
+.table thead th {
+    color: #c195a0 !important;
+}
+
+.table tbody tr:hover {
+    background-color: #fdf0f3;
+}
+
+.table td {
+    color: #81626a;
+    vertical-align: middle;
+}
+
+/* Section titles */
+.section-title {
+    color: #81626a;
+    font-size: 1.5rem;
+    border-left: 4px solid #efc0cc;
+    padding-left: 12px;
+    margin: 40px 0 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #efc0cc;
+    color: #554448;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+}
+
+footer nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+footer a {
+    font-size: 1.0rem;
+    color: #554448;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    color: #f5dfe6;
+}
+
+footer p {
+    font-size: 0.75rem;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+/* Form pages */
+.form-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 40px;
+    max-width: 560px;
+    margin: 40px auto;
+}
+
+.form-card h2 {
+    color: #81626a;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.form-card .form-label {
+    font-size: 0.8rem;
+}
+
+.form-card .form-control::placeholder {
+    color: #c195a0;
+}
+
+.form-card select option:disabled {
+    color: #c195a0;
+}
+
+.form-label {
+    color: #81626a;
+    font-weight: 500;
+}
+
+.form-check-input:checked {
+    background-color: #efc0cc;
+    border-color: #efc0cc;
+}
+
+.form-control:focus {
+    border-color: #efc0cc;
+    box-shadow: 0 0 0 0.2rem rgba(239,192,204,0.4);
+}
