@@ -14,7 +14,7 @@ Clube de assinatura de livros com curadoria literária — versão 2.0 com Boots
 - **Contato** (`contato.html`) — Formulário de contato
 - **Política de Privacidade** (`privacidade.html`) — Política de privacidade
 
-## Screenshots
+## Capturas de Tela
 
 ### Início
 ![Início — topo](photos/index-start.png)
